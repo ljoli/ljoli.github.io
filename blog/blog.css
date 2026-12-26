@@ -1,13 +1,118 @@
-#title{font-size: x-large;}
-        a.ablack{color:black !important;}
-        li{margin-bottom:8px;}
-        ul,ol{margin-left:24px;margin-right:24px;}
-        #all_posts{margin-top:24px;text-align:center;}
-        .subtitle{font-size:small;margin:12px 0px;}
-        .content p{margin-left:24px;margin-right:24px;}
-        h1{margin-bottom:12px !important;}
-        #description{font-size:large;margin-bottom:12px;}
-        h3{margin-top:42px;margin-bottom:8px;}
-        h4{margin-left:24px;margin-right:24px;}
-        img{max-width:100%;}
-        #twitter{line-height:20px;vertical-align:top;text-align:right;font-style:italic;color:#333;margin-top:24px;font-size:14px;}
+#title {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  letter-spacing: -0.04em;
+}
+
+a.ablack {
+  color: var(--text) !important;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+ul,
+ol {
+  margin-left: 24px;
+  margin-right: 24px;
+}
+
+#all_posts {
+  border-top: 1px dashed var(--border);
+  margin-top: 32px;
+  padding-top: 18px;
+  text-align: center;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 12px 0;
+}
+
+.subtitle:before {
+  color: var(--accent-warm);
+  content: "[";
+}
+
+.subtitle:after {
+  color: var(--accent-warm);
+  content: "]";
+}
+
+.content p,
+.content h4 {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+h1 {
+  margin-bottom: 12px !important;
+}
+
+#description {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+#description:before {
+  color: var(--accent);
+  content: "> ";
+}
+
+h3 {
+  border-top: 1px solid var(--border);
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  margin-bottom: 8px;
+  margin-top: 42px;
+  padding-top: 18px;
+}
+
+img {
+  max-width: 100%;
+}
+
+#twitter {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 20px;
+  margin-top: 24px;
+  text-align: right;
+  vertical-align: top;
+}
+
+code,
+pre {
+  background: #06100b;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-family: inherit;
+}
+
+code {
+  padding: 2px 5px;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 16px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  #divbody {
+    padding: 0 20px 24px;
+  }
+
+  .header {
+    padding: 24px 20px 18px;
+  }
+
+  .header:before {
+    font-size: 0.7rem;
+  }
+}
