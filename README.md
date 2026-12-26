@@ -5,6 +5,14 @@ compatible avec GitHub Pages. La page d'accueil présente un profil
 d'administrateur systèmes ; le contenu historique du blog reste disponible
 dans [`blog/`](blog/).
 
+## État du site
+
+- **Accueil** : présentation, compétences et pratiques d'exploitation.
+- **Publication** : GitHub Pages via GitHub Actions, sur chaque push vers `master`.
+- **Dépendances côté navigateur** : aucune bibliothèque JavaScript ni service externe.
+- **Archives** : l'ancien blog statique est conservé dans `blog/` sans être requis
+  pour construire l'accueil.
+
 ## Installation locale
 
 Prérequis : Ruby, Bundler et les outils de compilation Ruby usuels.

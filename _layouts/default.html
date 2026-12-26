@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   </head>
   <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
     <header class="site-header">
       <nav class="nav container" aria-label="Navigation principale">
         <a class="brand" href="{{ '/' | relative_url }}">ljoli<span>.</span></a>
@@ -20,7 +21,7 @@
       </nav>
     </header>
 
-    <main class="container">
+    <main class="container" id="contenu">
       {{ content }}
     </main>
 
