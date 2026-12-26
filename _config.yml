@@ -1,4 +1,23 @@
-theme: jekyll-theme-tactile
-timezone: FR
+title: "ljoli | Administrateur systèmes"
+description: "Profil professionnel de ljoli, administrateur systèmes orienté Linux, automatisation et infrastructure."
+url: "https://ljoli.github.io"
+baseurl: ""
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
 encoding: utf-8
 
+markdown: kramdown
+permalink: pretty
+
+github_username: ljoli
+repository: ljoli/ljoli.github.io
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - blog/*.tar.gz
+  - blog/bb.sh
+  - busybox
+  - yavta
