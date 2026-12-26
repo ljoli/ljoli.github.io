@@ -12,9 +12,16 @@ permalink: pretty
 
 github_username: ljoli
 repository: ljoli/ljoli.github.io
+author: ljoli
+blog_title: "My notepad on web"
+blog_description: "Notes sur Linux, l'administration système et l'informatique."
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-feed
+
+feed:
+  path: /blog/feed.xml
 
 exclude:
   - blog/*.tar.gz

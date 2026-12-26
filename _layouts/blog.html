@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'fr' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08110d">
+    {% seo %}
+    <link rel="alternate" type="application/atom+xml" title="{{ site.blog_title }} - Flux" href="{{ '/blog/feed.xml' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/blog/main.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/blog/blog.css' | relative_url }}">
+  </head>
+  <body>
+    <div id="divbodyholder">
+      <header class="headerholder">
+        <div class="header">
+          <div id="title">
+            <h1 class="nomargin">
+              <a class="ablack" href="{{ '/blog/' | relative_url }}">{{ site.blog_title }}</a>
+            </h1>
+            <div id="description">{{ site.blog_description }}</div>
+          </div>
+        </div>
+      </header>
+
+      <main id="divbody">
+        <div class="content">
+          {{ content }}
+        </div>
+        <footer id="footer">
+          <a href="{{ '/' | relative_url }}">Retour au profil sysadmin</a>
+          &mdash; <a href="{{ '/blog/feed.xml' | relative_url }}">Flux RSS</a>
+          <br>
+          Site statique généré avec Jekyll.
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

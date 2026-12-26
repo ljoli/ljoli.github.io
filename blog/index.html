@@ -1,38 +1,33 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml"><head>
-<meta http-equiv="Content-type" content="text/html;charset=UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="stylesheet" href="main.css" type="text/css" />
-<link rel="stylesheet" href="blog.css" type="text/css" />
-<link rel="alternate" type="application/rss+xml" title="Subscribe to this page..." href="feed.rss" />
-<title>My notepad on web</title>
-</head><body>
-<div id="divbodyholder">
-<div class="headerholder"><div class="header">
-<div id="title">
-<h1 class="nomargin"><a class="ablack" href="https://ljoli.github.io/blog/index.html">My notepad on web</a></h1>
-<div id="description">A blog on computer science</div>
-</div></div></div>
-<div id="divbody"><div class="content">
-<h3><a class="ablack" href="my-first-post.html">
-My first post
-</a></h3>
-<!-- bashblog_timestamp: #201905032016.52# -->
-<div class="subtitle">May 03, 2019 &mdash; 
-Koax
-</div>
-<!-- text begin -->
+---
+layout: blog
+title: Blog
+description: Notes et retours d'expérience sur l'informatique.
+---
 
-* use this blog like notepad on computer science
-I share all what I can...
+<section class="blog-intro">
+  <p class="prompt">cat ~/blog/README.md</p>
+  <h2>Notes d'administration système</h2>
+  <p>
+    Un carnet de notes sur Linux, les réseaux, l'automatisation et les
+    expérimentations d'infrastructure.
+  </p>
+</section>
 
-Tags: first
+{% for post in site.posts limit: 5 %}
+  <article class="post post--preview">
+    <h2><a class="ablack" href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <div class="subtitle">
+      {{ post.date | date: "%d/%m/%Y" }} &mdash; {{ post.author | default: site.author }}
+    </div>
+    {{ post.excerpt }}
+    <p><a href="{{ post.url | relative_url }}">Lire la note →</a></p>
+  </article>
+{% else %}
+  <p class="empty-state">Aucune note publiée.</p>
+{% endfor %}
 
-
-<!-- text end -->
-<div id="all_posts"><a href="all_posts.html">View more posts</a> &mdash; <a href="all_tags.html">All tags</a> &mdash; <a href="feed.rss">Subscribe</a></div>
-</div>
-<div id="footer">CC by-nc-nd <a href="http://twitter.com/example">Koax</a> &mdash; <a href="mailto:john&#64;smith&#46;com">john&#64;smith&#46;com</a><br/>
-Generated with <a href="https://github.com/cfenollosa/bashblog">bashblog</a>, a single bash script to easily create blogs like this one</div>
-</div></div>
-</body></html>
+<nav id="all_posts" aria-label="Navigation du blog">
+  <a href="{{ '/blog/all_posts.html' | relative_url }}">Toutes les notes</a>
+  &mdash; <a href="{{ '/blog/all_tags.html' | relative_url }}">Tags</a>
+  &mdash; <a href="{{ '/blog/feed.xml' | relative_url }}">Flux RSS</a>
+</nav>
